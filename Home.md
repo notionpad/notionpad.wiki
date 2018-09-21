@@ -1,1 +1,3 @@
-Welcome to the notionpad wiki!
+# notionpad 
+### Welcome to the notionpad wiki!
+
