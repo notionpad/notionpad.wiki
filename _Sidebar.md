@@ -1,3 +1,3 @@
 * [Notionpad](https://github.com/notionpad/notionpad/wiki)
-    * Entities
+    * **Entities**
         * [Project](https://github.com/notionpad/notionpad/wiki/Project)
