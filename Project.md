@@ -2,7 +2,7 @@
 Project
 
 ### Description
-Project aggregates knowledgebases, users and their relations
+Project aggregates knowledge bases, users and their relations
 
 ### Properties
 * **Name** - unique name of project. Restrictions: string, required, max length 255, must be valid url segment. Must must be unique among all projects.
